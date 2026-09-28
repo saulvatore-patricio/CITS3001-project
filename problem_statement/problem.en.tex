@@ -1,0 +1,53 @@
+\documentclass{article}
+\usepackage{url}
+\usepackage{parskip}
+
+\title{CITS3001 Project}
+\author{Saulvatore Patricio Astan}
+\date{2 October 2026}
+
+\begin{document}
+
+Rough idea of the problem
+
+\bigskip
+Two players are playing in a competitive marble grabbing tournament. There are two different colors of marbles, blue and red, 
+encoded as 0s and 1s respectively. The players are given M bags of marbles in the form of strings to
+which there can be L marbles in each bag. These players are also given a joint maximum of how many red and blue marbles they can take. 
+
+\medskip
+The bag of marbles presented to the players are displayed in a linear fashion going from left to right.
+Both players are given the option to either take the bag or to skip it. 
+If they take it, they must have enough remaining space for the correct colors and points will be awarded 
+based on how many marbles there are in the bag and their turn ends. If they skip the bag, their turn ends. 
+After all the bags have been considered, the player with more points wins.
+
+\bigskip
+Assume both players play optimally and Player A always goes first. Return true if Player A can guarantee at least a draw.
+
+\bigskip
+Input: 
+You are given three integers M, z and o. The next M lines are the strings which represents the bag of marbles, z and o will represent
+the maximum number of blue and red marbles both players can have.
+
+
+\bigskip
+Constraints:
+
+\smallskip
+$1 <= M <= 100$
+
+$1 <= L <= 20$
+
+$0 <= z, o <= 100$
+
+
+\bigskip
+inspirations:
+\smallskip
+
+- \url{https://leetcode.com/problems/predict-the-winner/description/}
+
+- \url{https://leetcode.com/problems/ones-and-zeroes/description/?envType=problem-list-v2&envId=50vif4uc} 
+
+\end{document}
