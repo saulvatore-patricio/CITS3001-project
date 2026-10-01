@@ -36,10 +36,10 @@ def topDownApproach(bag, amountZeros, amountOnes):
     
     return topDownDp(0, amountZeros, amountOnes) >= 0
 
-"""a,b,c = map(int, input().split())
+a,b,c = map(int, input().split())
 lis = []
 for i in range(a):
     x = str(input())
     lis.append(x)
 
-print(topDownApproach(lis, b,c))"""
+print(topDownApproach(lis, b,c))

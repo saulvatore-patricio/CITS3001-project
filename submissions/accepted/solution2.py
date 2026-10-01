@@ -20,7 +20,7 @@ def bottomUpApproach(str, amountZeros, amountOnes):
         for zeros in range(amountZeros + 1):
             for ones in range(amountOnes + 1):
 
-                skip = -dptable[i + 1][zeros[ones]]
+                skip = -dptable[i + 1][zeros][ones]
 
                 take = -99999
 
@@ -29,4 +29,11 @@ def bottomUpApproach(str, amountZeros, amountOnes):
 
                 dptable[i][zeros][ones] = max(skip,take)
     return dptable[0][amountZeros][amountOnes] >= 0
-          
+
+a,b,c = map(int, input().split())
+lis = []
+for i in range(a):
+    x = str(input())
+    lis.append(x)
+
+print(bottomUpApproach(lis, b,c))          

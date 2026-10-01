@@ -27,3 +27,11 @@ def naiveTopDownApproach(str, amountZeros, amountOnes):
         return max(skip, take)
     
     return topDownDp(0, amountZeros, amountOnes) >= 0
+
+a,b,c = map(int, input().split())
+lis = []
+for i in range(a):
+    x = str(input())
+    lis.append(x)
+
+print(naiveTopDownApproach(lis, b,c))

@@ -1,16 +1,19 @@
-problem-format-version: 2026-10
-name: Marbles
+problem_format_version: 2023-07
+
+name:
+  en: Competitive Marble Grabbing
+
+uuid: 0b371aff-2fb1-4ae1-a218-e4876b7fbfa8
+
 type: pass-fail
-author: Saulvatore Patricio Astan
+
 source: CITS3001 Project
-source_url: .
-license: .
-rights_owner: .
+license: educational
 
 limits:
   time_multipliers:
-  ac_to_time_limit: 2.0
-  time_limit_to_tle: 1.5
+    ac_to_time_limit: 2.0
+    time_limit_to_tle: 1.5
   time_limit: 1.0
   time_resolution: 1.0
   memory: 2048
@@ -22,8 +25,6 @@ limits:
   validation_memory: 2048
   validation_output: 8
 
-validation: custom
-
 keywords: [dynamic programming, knapsack, minimax]
 
-languages: python3
+languages: [python3]
