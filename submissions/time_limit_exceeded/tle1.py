@@ -1,16 +1,16 @@
 # missing caching causes complexity to be exponential
 
-def naiveTopDownApproach(str, amountZeros, amountOnes):
+def naiveTopDownApproach(bag, amountZeros, amountOnes):
     count = []
 
-    for i in str:
+    for i in bag:
         zeros = i.count('0')
         ones = i.count('1')
         count.append((zeros,ones))
  
     def topDownDp(index, zerosRemaining, onesRemaining):
 
-        if index == len(str):
+        if index == len(bag):
             return 0
         
         number_of_zeros, number_of_ones = count[index]
@@ -28,10 +28,10 @@ def naiveTopDownApproach(str, amountZeros, amountOnes):
     
     return topDownDp(0, amountZeros, amountOnes) >= 0
 
-a,b,c = map(int, input().split())
+m,z,o = map(int, input().split())
 lis = []
-for i in range(a):
+for i in range(m):
     x = str(input())
     lis.append(x)
 
-print(naiveTopDownApproach(lis, b,c))
+print(naiveTopDownApproach(lis, z,o)) 

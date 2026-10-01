@@ -1,6 +1,0 @@
-PWD /Users/patricio/Desktop/CITS3001 Project/statement
-INPUT /usr/local/texlive/2026basic/texmf.cnf
-INPUT /usr/local/texlive/2026basic/texmf-dist/web2c/texmf.cnf
-INPUT /usr/local/texlive/2026basic/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT /Users/patricio/Desktop/CITS3001 Project/statement/problem.en.tex
-OUTPUT problem.en.log

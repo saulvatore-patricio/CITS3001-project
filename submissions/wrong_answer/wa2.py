@@ -47,3 +47,11 @@ def topDownApproach(bag, amountZeros, amountOnes):
         return max(skip, take)
     
     return wrongTopDownDp(0, amountZeros, amountOnes) >= 0
+
+m,z,o = map(int, input().split())
+lis = []
+for i in range(m):
+    x = str(input())
+    lis.append(x)
+
+print(topDownApproach(lis, z,o)) 

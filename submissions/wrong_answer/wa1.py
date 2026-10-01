@@ -32,8 +32,16 @@ def greedy_implementation(bag, amountZeros, amountOnes):
                 player_B += points
         
         # skipping ends current player's turn
-        player_A_turn = False
+        player_A_turn = not player_A_turn
 
     # the returning condition is if player A's points is greater than or equal to player B's points
     # this equates to if player A can at least guarantee a draw.
     return player_A >= player_B
+
+m,z,o = map(int, input().split())
+lis = []
+for i in range(m):
+    x = str(input())
+    lis.append(x)
+
+print(greedy_implementation(lis, z,o)) 
