@@ -1,9 +1,9 @@
 from functools import cache
 
-def topDownApproach(str, amountZeros, amountOnes):
+def topDownApproach(bag, amountZeros, amountOnes):
     count = []
 
-    for i in str:
+    for i in bag:
         zeros = i.count('0')
         ones = i.count('1')
         count.append((zeros,ones))
@@ -11,7 +11,7 @@ def topDownApproach(str, amountZeros, amountOnes):
     @cache
     def topDownDp(index, zerosRemaining, onesRemaining):
 
-        if index == len(str):
+        if index == len(bag):
             return 0
         
         number_of_zeros, number_of_ones = count[index]
