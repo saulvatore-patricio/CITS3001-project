@@ -3,14 +3,16 @@ from functools import cache
 def topDownApproach(bag, amountZeros, amountOnes):
     count = []
 
+    # we first count how many zeros and ones are available in each bag to avoid string processing during DP
     for i in bag:
         zeros = i.count('0')
         ones = i.count('1')
         count.append((zeros,ones))
  
-    @cache
+    @cache # memoization
     def topDownDp(index, zerosRemaining, onesRemaining):
-
+        
+        # base case for when there are no more bags, therefore no points to be gained
         if index == len(bag):
             return 0
         
@@ -32,8 +34,9 @@ def topDownApproach(bag, amountZeros, amountOnes):
             # substracting tell the current player how many points will their advantage/disadvantage be if they take now
             take = points - topDownDp(index + 1, zerosRemaining - number_of_zeros, onesRemaining - number_of_ones)
 
+        # returns best (optimal) play
         return max(skip, take)
-    
+    # returns if player A will at least guarantee a draw
     return topDownDp(0, amountZeros, amountOnes) >= 0
 
 m,z,o = map(int, input().split())
