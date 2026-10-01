@@ -3,18 +3,21 @@
 \section*{Problem Description}
 
 
-Two players are playing in a competitive marble grabbing tournament. There are two different colors of marbles, blue and red, 
-encoded as 0s and 1s respectively. The players are given $M$ bags of marbles in the form of strings to
-which there can be $L$ marbles in each bag. These players are also given a shared maximum of how many red and blue marbles they can take. 
+Two players are playing in a competitive marble grabbing tournament. The players are given $M$ bags of marbles in the form of strings to
+which there can be $L$ marbles in each bag. There are two different colors of marbles, blue $z$ and red $o$, 
+encoded as 0s and 1s respectively. These players are also given a shared maximum of how many $z$ red and $o$ blue marbles they can take
+for the entire game. 
+Whenever either player takes a bag, all the marbles are added onto the shared capacity used.
 
 
 The bag of marbles presented to the players are displayed in a linear fashion going from left to right.
 Both players are given the option to either take the bag or to skip it. 
 If they take it, they must have enough remaining space for the correct colors and points will be awarded 
-based on how many marbles there are in the bag, their turn ends. If they skip, their turn ends. 
+based on how many marbles there are in the bag, their turn ends. If they skip, their turn ends. Once a player's turn ends, 
+the next bag is considered by the next player. Each bag is considered exactly once.
 After all the bags have been considered, the player with more points wins.
 
-Assume both players play optimally and Player A always goes first. Return true if Player A can guarantee at least a draw.
+Assume both players play optimally and Player A always goes first. Determine whether player A can guarantee a draw at least.
 
 \section*{Input}
 You are given three integers $M$, $z$ and $o$ ($0 \le M \le 100$, $0 \le z, o \le 100$). M represents the number of bag of marbles,
@@ -27,7 +30,6 @@ Output \texttt{True} if Player A can at least guarantee a draw, else output \tex
 
 \section*{Constraints}
 Constraints:
-
 
 $0 <= M <= 100$
 
